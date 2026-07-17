@@ -7,7 +7,7 @@ export const siteConfig = {
   email: "leo.wawr@gmail.com",
   githubUrl: "https://github.com/LeoW19",
   linkedinUrl: "https://www.linkedin.com/in/leo-wawrzyniak-lw/",
-  cvPath: "/cv/Lebenslauf-Leo-Wawrzyniak.pdf",
+  cvPath: "/cv/simpleCV.pdf",
   nav: [
     { href: "/about", label: "Über mich" },
     { href: "/projects", label: "Projekte" },
