@@ -16,8 +16,8 @@ ROUTES=(
   "/hobbies/beispiel-beitrag-1"
   "/contact"
   "/imprint"
-  "/privacy"
-  "/disclaimer"
+  "/sitemap.xml"
+  "/robots.txt"
 )
 
 echo "== TypeScript check =="

@@ -16,7 +16,8 @@ Status: draft v2 — open questions marked at the bottom
 | Package manager | npm (default) | Change if you have a preference (pnpm/yarn). |
 | Hosting | **Localhost only for v1** (`npm run dev`) | Domain purchase and deployment (Vercel or otherwise) is a later-phase decision, not needed to build the site. |
 | Theming | Light/dark mode toggle, dark as default | Matches reference site. |
-| i18n (site language) | **Deferred.** Build v1 single-language in **German (DE)** (structure ready to add a locale layer / EN later, but no toggle/translation files yet). | Legal pages (Impressum, Datenschutz) are DE by nature anyway, so this aligns naturally. |
+| i18n (site language) | **Deferred.** Build v1 single-language in **German (DE)** (structure ready to add a locale layer / EN later, but no toggle/translation files yet). | The Impressum page is DE by nature anyway, so this aligns naturally. |
+| Legal pages | Only **Impressum** — no Datenschutzerklärung or Haftungsausschluss. | Site has no forms, cookies, tracking, or logins, so there's no personal-data processing that would require a Datenschutzerklärung; the disclaimer page was dropped as unnecessary for a simple personal site. |
 | Content strategy | **Lorem ipsum / placeholder content for v1.** All real copy (About text, project descriptions, hobby posts) comes in **v1.1**. v1's job is to get the structure, layout, and components right. | Placeholder images (e.g. solid-color blocks or free stock placeholders) stand in for the profile photo and any hobby photos until real assets are supplied. |
 | Contact method | **`mailto:` link** to `leo.wawr@gmail.com` | No contact form, no email-sending backend needed. |
 | GitHub link | **Dummy placeholder URL** (e.g. `https://github.com/your-handle`) | To be swapped for the real handle later. |
@@ -77,9 +78,7 @@ All pages are public and linked from the navbar/footer:
 /hobbies          Blog-style index — grid of hobby posts (image + title + excerpt)
 /hobbies/[slug]   Individual hobby post — heading, meta, body text, photos
 /contact          mailto: link + social links (GitHub dummy link, LinkedIn)
-/imprint          Impressum (legally required, DE)
-/privacy          Datenschutz (legally required, DE)
-/disclaimer       Optional, matches reference site
+/imprint          Impressum
 ```
 
 Navbar links to About / Projects / CV / Hobbies / Contact. Footer duplicates the page nav and additionally hosts legal links and site settings (theme, cookies).
@@ -110,11 +109,7 @@ my-webpage/
 │   │   │       └── page.tsx           # blog post detail
 │   │   ├── contact/
 │   │   │   └── page.tsx
-│   │   ├── imprint/
-│   │   │   └── page.tsx
-│   │   ├── privacy/
-│   │   │   └── page.tsx
-│   │   └── disclaimer/
+│   │   └── imprint/
 │   │       └── page.tsx
 │   ├── components/                   # shared, reusable UI pieces
 │   │   ├── layout/                    # Navbar, Footer, ThemeToggle

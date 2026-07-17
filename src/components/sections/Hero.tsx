@@ -10,9 +10,9 @@ export function Hero() {
         Hallo, ich bin Leo 👋
       </h1>
       <p className="mt-6 text-lg text-muted-foreground">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-        eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim
-        ad minim veniam quis nostrud exercitation.
+        Softwareentwickler mit Blick fürs große Ganze – vom Embedded-C über
+        Spring-Boot-Backends bis zu KI-Modellen für die Medizintechnik. Ich
+        denke nicht in Schichten, sondern in Systemen.
       </p>
       <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
         <ButtonLink href="/about" variant="primary">

@@ -16,8 +16,7 @@ export default function ContactPage() {
         Kontakt
       </h1>
       <p className="mt-4 text-lg text-muted-foreground">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Melde dich
-        gerne bei mir.
+        Melde dich gerne bei mir.
       </p>
 
       <ButtonLink href={`mailto:${siteConfig.email}`} variant="primary" className="mt-8">

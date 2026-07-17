@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 
 const facts = [
   { icon: MapPin, text: siteConfig.location },
-  { icon: Briefcase, text: "Lorem ipsum dolor sit amet (aktuelle Position)" },
-  { icon: Heart, text: "Lorem ipsum dolor sit amet (Leidenschaft/Fokus)" },
+  { icon: Briefcase, text: "avasis Solutions GmbH - Software Engineer" },
+  { icon: Heart, text: "Die Geschichte der Zahlen erzählen - Data Analyst" },
 ];
 
 export default function AboutPage() {
@@ -21,7 +21,8 @@ export default function AboutPage() {
         Über mich
       </h1>
       <p className="mt-4 text-lg text-muted-foreground">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Breites technisches Fundament, ein klarer Fokus: verlässliche
+        Software für anspruchsvolle Umgebungen.
       </p>
 
       <div className="mt-12 grid gap-10 sm:grid-cols-[1.4fr_1fr]">
@@ -37,16 +38,21 @@ export default function AboutPage() {
 
           <div className="mt-8 space-y-4 text-muted-foreground">
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco
-              laboris nisi ut aliquip ex ea commodo consequat.
+              Ich verbinde vier Jahre Softwareentwicklung mit einem
+              ungewöhnlich breiten technischen Fundament – von Embedded C über Java/Spring-Boot-Backends
+              bis zu Python und Deep Learning. Diese Bandbreite kommt nicht von ungefähr: Ich habe in
+              sicherheitskritischer Medizintechnik, in der
+              Fullstack-Webentwicklung und zuletzt im Aufbau eines
+              technischen Support-Teams gearbeitet.
             </p>
             <p>
-              Duis aute irure dolor in reprehenderit in voluptate velit esse
-              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-              cupidatat non proident, sunt in culpa qui officia deserunt
-              mollit anim id est laborum.
+              Was sich durch alle Stationen zieht, bestätigen auch meine
+              Arbeitszeugnisse: eine schnelle Auffassungsgabe, ein
+              methodisches Vorgehen bei komplexen Problemen und hohe
+              Zuverlässigkeit auch unter Zeitdruck. Besonders am Herzen liegt
+              mir der Schnittpunkt aus Softwareentwicklung und Medizintechnik
+              – meine Masterthesis zur Krebsklassifizierung hyperspektraler
+              Mikroskopiedaten mit TensorFlow war dafür der Ausgangspunkt.
             </p>
           </div>
         </div>
@@ -57,8 +63,7 @@ export default function AboutPage() {
             <p className="font-heading font-bold">Mein Lebenslauf</p>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mehr zu
-            Erfahrung und Qualifikationen im Lebenslauf.
+            Mehr zu Erfahrung und Qualifikationen im Lebenslauf.
           </p>
           <ButtonLink href="/cv" variant="secondary" className="mt-4 w-full justify-center">
             Lebenslauf ansehen

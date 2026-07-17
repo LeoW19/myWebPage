@@ -3,21 +3,23 @@ export type Project = {
   title: string;
   tags: string[];
   description: string;
+  url?: string;
 };
 
 export const projects: Project[] = [
   {
     slug: "mdku-demonstrator",
     title: "MDKU Demonstrator",
-    tags: ["HTML", "JavaScript", "CSS"],
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+    tags: ["HTML", "Vanilla JavaScript", "CSS"],
+    description: "Website zur Demonstration des MDKU Datenmodells. Anforderung: Keine serverseitigen Anpassungen, demnach keine Installation von Frameworks möglich.",
+    url: "https://mdku.digital/",
   },
   {
     slug: "masterthesis-hyperspektrale-mikroskopie",
     title: "Masterthesis: Krebsklassifizierung hyperspektraler Mikroskopiedaten",
     tags: ["Python", "TensorFlow", "Deep Learning"],
     description:
-      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      "Automatisierte Klassifikation von gesundem und krankhaftem Gewebe bei kolorektalem Krebs anhand hyperspektraler histologischer Aufnahmen, um Pathologen im Diagnoseprozess zu entlasten. Herausforderung war die Größe eines einzelnen Datensatzes, sowie die geringe Anzahl an Datensätzen. Die Daten wurden vorverarbeitet, gepatched und anschließend mit verschiedenen CNN Iterationen erfolgreich klassifiziert werden.",
+    url: "https://www.iccas.de/",
   },
 ];

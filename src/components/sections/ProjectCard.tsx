@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react";
 import type { Project } from "@/content/projects";
 import { Card } from "@/components/ui/Card";
 
@@ -16,6 +17,17 @@ export function ProjectCard({ project }: { project: Project }) {
         ))}
       </div>
       <p className="mt-4 text-sm text-muted-foreground">{project.description}</p>
+      {project.url && (
+        <a
+          href={project.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
+        >
+          {project.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+          <ExternalLink className="h-3.5 w-3.5" />
+        </a>
+      )}
     </Card>
   );
 }

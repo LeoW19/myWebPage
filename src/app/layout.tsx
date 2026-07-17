@@ -3,6 +3,7 @@ import { Inter, Poppins } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
+import { siteUrl } from "@/content/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -17,6 +18,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Leo Wawrzyniak – Softwareentwickler",
   description:
     "Persönliche Website von Leo Wawrzyniak, Softwareentwickler mit Fokus auf MedTech, Fullstack-Entwicklung und KI.",

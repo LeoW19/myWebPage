@@ -15,15 +15,8 @@ export default function ImprintPage() {
       <div className="mt-10 space-y-8 text-sm text-muted-foreground">
         <div>
           <h2 className="font-heading text-lg font-bold text-foreground">
-            Angaben gemäß § 5 TMG
+            Diese private Website benötigt kein Impressum
           </h2>
-          <p className="mt-2">
-            [Platzhalter] {siteConfig.name}
-            <br />
-            [Platzhalter Straße und Hausnummer]
-            <br />
-            [Platzhalter PLZ und Ort]
-          </p>
         </div>
 
         <div>
@@ -32,27 +25,6 @@ export default function ImprintPage() {
           </h2>
           <p className="mt-2">
             E-Mail: {siteConfig.email}
-            <br />
-            [Platzhalter Telefonnummer]
-          </p>
-        </div>
-
-        <div>
-          <h2 className="font-heading text-lg font-bold text-foreground">
-            Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
-          </h2>
-          <p className="mt-2">
-            [Platzhalter] {siteConfig.name}, Anschrift wie oben.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="font-heading text-lg font-bold text-foreground">
-            Haftung für Inhalte
-          </h2>
-          <p className="mt-2">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
         </div>
       </div>

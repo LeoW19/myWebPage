@@ -14,7 +14,7 @@ export default function ProjectsPage() {
         Projekte
       </h1>
       <p className="mt-4 text-lg text-muted-foreground">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Eine Auswahl meiner aktuellen Projekte.
       </p>
 
       <div className="mt-12 grid gap-6 sm:grid-cols-2">

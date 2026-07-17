@@ -14,8 +14,7 @@ export default function CvPage() {
         Lebenslauf
       </h1>
       <p className="mt-4 text-lg text-muted-foreground">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Hier findest
-        du meinen aktuellen Lebenslauf als PDF.
+        Hier findest du meinen aktuellen Lebenslauf als PDF.
       </p>
 
       <ButtonLink
@@ -27,14 +26,6 @@ export default function CvPage() {
       >
         Lebenslauf herunterladen <Download className="h-4 w-4" />
       </ButtonLink>
-
-      <div className="mt-12 aspect-[1/1.414] w-full overflow-hidden rounded-2xl border border-border">
-        <iframe
-          src={siteConfig.cvPath}
-          title="Lebenslauf Vorschau"
-          className="h-full w-full"
-        />
-      </div>
     </section>
   );
 }

@@ -11,17 +11,17 @@ const highlights: Highlight[] = [
   {
     icon: Code2,
     title: "Softwareentwicklung",
-    subtitle: "Lorem ipsum dolor sit amet consectetur",
+    subtitle: "Python, Java",
   },
   {
     icon: Palette,
     title: "MedTech & KI",
-    subtitle: "Lorem ipsum dolor sit amet consectetur",
+    subtitle: "Effizienzsteigerung mit AI, Krebsklassifizierung mit CNNs, Lokale LLMs",
   },
   {
     icon: Zap,
     title: "Fullstack & DevOps",
-    subtitle: "Lorem ipsum dolor sit amet consectetur",
+    subtitle: "MDKU Website, Diese Website, Docker&GitHub Actions",
   },
 ];
 

@@ -58,8 +58,6 @@ ROUTES=(
   "/hobbies/beispiel-beitrag-1"
   "/contact"
   "/imprint"
-  "/privacy"
-  "/disclaimer"
 )
 
 for route in "${ROUTES[@]}"; do
@@ -79,8 +77,6 @@ Expected result — every route returns `200`:
 /hobbies/beispiel-beitrag-1 -> 200
 /contact -> 200
 /imprint -> 200
-/privacy -> 200
-/disclaimer -> 200
 ```
 
 ## 5. Spot-check rendered content
@@ -98,6 +94,22 @@ curl -s "$BASE_URL/hobbies/beispiel-beitrag-1" | grep -o '<h1[^>]*>[^<]*'
 
 ---
 
+## 6. `sitemap.xml` / `robots.txt`
+
+Generated dynamically (`src/app/sitemap.ts`, `src/app/robots.ts`) from `NEXT_PUBLIC_SITE_URL`
+(see `.env.example`) — defaults to `http://localhost:3000` locally, must be set to the real
+domain in the host's environment variables once deployed.
+
+```bash
+curl -s "$BASE_URL/sitemap.xml"
+curl -s "$BASE_URL/robots.txt"
+```
+
+Both should list URLs starting with `$BASE_URL`, not `localhost` (once deployed with
+`NEXT_PUBLIC_SITE_URL` set correctly).
+
+---
+
 ## Running everything at once
 
 ```bash
@@ -107,7 +119,7 @@ BASE_URL="https://your-domain.tld" ./tests/verify.sh   # against a live deployme
 
 ---
 
-## 6. `npm start` is NOT a dev server (unlike Create React App)
+## 7. `npm start` is NOT a dev server (unlike Create React App)
 
 The default React docs say `npm install` then `npm start` gives you a local dev server.
 **This does not hold for this project** — it's Next.js, not Create React App. Confirmed by
