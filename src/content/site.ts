@@ -4,7 +4,7 @@ export const siteConfig = {
   name: "Leo Wawrzyniak",
   role: "Softwareentwickler",
   location: "Leipzig, Deutschland",
-  email: "leo.wawr@gmail.com",
+  email: "info@waw-dev.de",
   githubUrl: "https://github.com/LeoW19",
   linkedinUrl: "https://www.linkedin.com/in/leo-wawrzyniak-lw/",
   cvPath: "/cv/simpleCV.pdf",
